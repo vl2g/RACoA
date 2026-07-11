@@ -1,8 +1,8 @@
-# RA-CoA
+# Official implementation of our TMLR paper, **RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**.
 
 ![Views](https://api.visitorbadge.io/api/visitors?path=RA-CoA-TMLR&label=views&countColor=%23263759)
 
-Official implementation of our TMLR paper, **RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**.
+
 
 RA-CoA is a training-free framework for fine-grained fashion image captioning. It retrieves visually similar products from a product knowledge base (ProductKB), obtains relevant attribute names from the retrieved products, predicts the corresponding values for a query image, and generates an attribute-grounded caption using retrieved examples.
 
